@@ -1,4 +1,4 @@
-
+Enhance your SaferVPN experience with new SaferVPN Plugin | kill-switch + PPTP-support, the #1 plugin. Includes kill-switch and PPTP-support for a safer and more private online
 
 
 
